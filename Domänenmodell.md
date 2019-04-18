@@ -1,0 +1,1 @@
+# Domänenmodell für "Reisegruppen"
