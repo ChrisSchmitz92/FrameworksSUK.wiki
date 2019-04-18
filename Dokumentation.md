@@ -1,6 +1,6 @@
-04.04 
+## 04.04 
 
-Ziele des Tages :
+**Ziele des Tages :**
 
 -	einen Überblick über die Inhalte, Anforderungen und Erfolgskriterien des Kurses erlangt zu haben,
 -	die Motivation und das Grundverständnis asynchroner Systemarchitekturen aus dem Modul "Grundlagen des Web" aufgefrischt zu haben,
@@ -8,13 +8,13 @@ Ziele des Tages :
 -	eine bewußte und begründete Wahl eine Problemszenarios getroffen zu haben und Teams gebildet zu haben
 -	Individuelle auf die Workshopaufgabe ausgerichtete Kompetenzziele identifiziert haben und einen Plan zur Erreichung mit den Mentoren abgestimmt haben und im Git dokumentiert haben
 
-Ziele die wir an diesem Tag nicht erreichten:
+**Ziele die wir an diesem Tag nicht erreichten:**
 
 -	ein erstes Verständnis des Reactive Manifesto erlangt zu haben
 -	die Motivation und das Grundverständnis asynchroner Systemarchitekturen aus dem Modul "Grundlagen des Web" aufgefrischt zu haben,
 
 
-Ziele die wir uns bis zum kommenden Termin festlegten:
+**Ziele die wir uns bis zum kommenden Termin festlegten:**
 
 -	Sich genauer über Reactive Design zu informieren
 -	Das 1 & 2 Kapitel aus dem Buch „Reactive Design Pattern“ zu lesen
@@ -41,9 +41,9 @@ Alle diese Ziele wurden bis zum nächsten Termin erreicht.
 
 
 
-11.04
+## 11.04
 
-Ziele des Tages :
+**Ziele des Tages :**
 
 -	Fragen und Erkenntnisse aus dem Studium der Literaturaufgabe in der Diskussion geklärt haben,
 -	das Lernportfolio zu diesem Teil abgeschlossen haben,
@@ -58,7 +58,7 @@ Ziele des Tages :
 **Ziele die wir an diesem Tag nicht erreicht haben:**
 -	einen im git dokumentierten Plan für die Aktivitäten bis zum Beginn des nächsten Termins vorstellen
 
-Ziele die wir uns bis zum kommenden Termin festlegten:
+**Ziele die wir uns bis zum kommenden Termin festlegten:**
 -	Prototypen ausarbeiten, sodass in beide Richtungen kommuniziert werden kann
 -	Einbinnden der Telegramm API
 -	Domänenmodell überarbeiten
