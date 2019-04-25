@@ -63,9 +63,9 @@ Alle diese Ziele wurden bis zum nächsten Termin erreicht.
 -	Einbinnden der Telegramm API
 -	Domänenmodell überarbeiten
 
-# 25.04
+## 25.04
 
-Ziele des Tages:
+### Ziele des Tages:
 
 -	Fragen und Erkenntnisse aus dem Studium der Literaturaufgabe in der Diskussion geklärt haben,
 -	das Lernportfolio zum Thema "Reactive Design" bis spätestens 23:59 abgeschlossen haben und als pdf per 
@@ -77,3 +77,4 @@ Ziele des Tages:
         Fachdiskurs vertreten zu haben,
 -	einen ersten Prototypen fertiggestellt zu haben, der zentrale Funktionen und erste Anwendungslogik 
         demonstriert, die für das Problemszenario sinnvoll ist sowie
+-	Ziele für die zweite Projektphase definiert und im git dokumentiert zu haben
