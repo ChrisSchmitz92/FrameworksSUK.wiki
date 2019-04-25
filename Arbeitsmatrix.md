@@ -1,4 +1,4 @@
-|   Themen/Namen	|   Christopher	|   Dogus	|   Bogdan	|   	
+|   Themen/Namen	|   Christopher Schmitz	|   Dogus Ünsalan	|   Bogdan Krenz	|   	
 |---	|---	|---	|---	|
 |   Projektidee	|   33,3%	|   33,3%	|   33,3%	|   	
 |   Proof of Concept	|   15%	|   15%	|   70%	|   	
