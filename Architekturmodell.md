@@ -1,0 +1,1 @@
+![Architekturmodell](https://user-images.githubusercontent.com/36820088/56752285-30982000-6788-11e9-9cd9-b673ade8cd50.png)
