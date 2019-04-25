@@ -1,4 +1,5 @@
 # Domänenmodell für "Reisegruppen"
 
-<img width="1125" alt="Domänenmodell" src="https://user-images.githubusercontent.com/44299610/56362256-b137a900-61e9-11e9-9d65-ef740b11566b.png">
+<img width="1084" alt="Domänenmodell" src="https://user-images.githubusercontent.com/44299610/56732402-81deea00-675d-11e9-8f5e-24fa80d7022e.png">
+
 
