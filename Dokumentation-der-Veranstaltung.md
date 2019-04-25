@@ -65,7 +65,7 @@ Alle diese Ziele wurden bis zum nächsten Termin erreicht.
 
 ## 25.04
 
-### Ziele des Tages:
+**Ziele des Tages :**
 
 -	Fragen und Erkenntnisse aus dem Studium der Literaturaufgabe in der Diskussion geklärt haben,
 -	das Lernportfolio zum Thema "Reactive Design" bis spätestens 23:59 abgeschlossen haben und als pdf per 
