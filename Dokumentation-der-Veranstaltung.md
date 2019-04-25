@@ -67,6 +67,7 @@ Alle diese Ziele wurden bis zum nächsten Termin erreicht.
 
 Ziele des Tages:
 
--	Prototypen ausarbeiten, sodass in beide Richtungen kommuniziert werden kann
--	Einbinnden der Telegramm API
--	Domänenmodell überarbeiten
+-	Fragen und Erkenntnisse aus dem Studium der Literaturaufgabe in der Diskussion geklärt haben,
+-	das Lernportfolio zum Thema "Reactive Design" bis spätestens 23:59 abgeschlossen haben und als pdf per 
+        Mail an den Dozenten geschickt zu haben,
+-	Ein erstes Verständnis für das Thema "offene Daten" erlangt zu haben,
