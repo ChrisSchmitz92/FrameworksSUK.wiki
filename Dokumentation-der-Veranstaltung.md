@@ -63,7 +63,7 @@ Alle diese Ziele wurden bis zum nächsten Termin erreicht.
 -	Einbinnden der Telegramm API
 -	Domänenmodell überarbeiten
 
-##25.04
+# 25.04
 
 Ziele des Tages:
 
@@ -71,3 +71,9 @@ Ziele des Tages:
 -	das Lernportfolio zum Thema "Reactive Design" bis spätestens 23:59 abgeschlossen haben und als pdf per 
         Mail an den Dozenten geschickt zu haben,
 -	Ein erstes Verständnis für das Thema "offene Daten" erlangt zu haben,
+-	den Fortschritt bei der Erreichung der individuellen Kompetenzziele mit den Mentoren besprochen haben und 
+        die Kompetenzziele ggfs. verfeinert zu haben,
+-	Domänenmodell und Architektur für den vorgesehenen Prototyp in einer ersten Version fertiggestellt und im 
+        Fachdiskurs vertreten zu haben,
+-	einen ersten Prototypen fertiggestellt zu haben, der zentrale Funktionen und erste Anwendungslogik 
+        demonstriert, die für das Problemszenario sinnvoll ist sowie
