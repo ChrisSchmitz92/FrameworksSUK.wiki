@@ -12,7 +12,7 @@
 
 <img width="943" alt="DomänenmodellNeu" src="https://user-images.githubusercontent.com/44299610/56737506-d472d300-676a-11e9-8b41-5e058e8a8bfe.png">
 
-4.Die finale Version unseres Domänenmodells. Überarbeitet und genaue Beschriftungen, zu den jeweiligen Beziehungen hinzugefügt.
+4. Die finale Version unseres Domänenmodells. Überarbeitet und genaue Beschriftungen, zu den jeweiligen Beziehungen hinzugefügt.
 
 <img width="957" alt="Domänenmodell0905" src="https://user-images.githubusercontent.com/44299610/57451529-d73cf000-7261-11e9-8fe4-5c37e68ff1c1.png">
 
